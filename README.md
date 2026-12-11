@@ -9,6 +9,7 @@ This repository is **not an official Cognigy product** — it is a personal coll
 | Connector | What it ingests |
 |---|---|
 | [freshdesk-knowledge](./freshdesk-knowledge/) | Freshdesk Solutions articles. One Knowledge Source per **folder** (`<Category> / <Folder>`), with delete/move/category-removal reconciliation. Uses HTTP Basic auth (API key). |
+| [freshservice-knowledge](./freshservice-knowledge/) | Freshservice Solutions articles. One Knowledge Source per **folder** (`<Category> / <Folder>`, sub-folders included), a per-article `articleUrl` in chunk metadata, and delete reconciliation. Uses HTTP Basic auth (API key). |
 | [microsoft-sharepoint-knowledge](./microsoft-sharepoint-knowledge/) | SharePoint document libraries (docx, pdf, txt, md, html, etc.) and modern Site Pages, via Microsoft Graph. Azure App Registration with `Sites.Read.All` + `Files.Read.All`. |
 | [service-now-knowledge](./service-now-knowledge/) | ServiceNow `kb_knowledge` articles (filterable by Knowledge Base, language, workflow state). Uses ServiceNow's scoped KM API over OAuth 2.0 Password Grant. |
 
@@ -50,4 +51,4 @@ If a connector here would also benefit the wider community, consider opening a p
 
 ## License
 
-[MIT](./LICENSE). You are subject to the terms of the third-party providers (Freshdesk, SharePoint/Microsoft Graph, ServiceNow) that you connect to. Cognigy and the author take no responsibility for your use of those services.
+[MIT](./LICENSE). You are subject to the terms of the third-party providers (Freshdesk, Freshservice, SharePoint/Microsoft Graph, ServiceNow) that you connect to. Cognigy and the author take no responsibility for your use of those services.
